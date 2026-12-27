@@ -58,3 +58,7 @@ Arquivos gerados em `outputs/`:
 - `model_1_summary.txt`, `model_5_summary.txt`, `model_7_summary.txt` e os respectivos `_shapiro.txt`, `_breusch_pagan.txt`, `_durbin_watson.txt`;
 - `boxcox_summary.txt`, `adjusted_dataset_summary.txt`;
 - `sales_corrplot.png`, `model_1_diagnostics.png`.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
